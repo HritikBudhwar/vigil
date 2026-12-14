@@ -1,0 +1,881 @@
+{
+ "A. Baseline schedule": {
+  "strategy": "baseline",
+  "trials": 40,
+  "seed": 2026,
+  "flight_min_per_day": 315.7,
+  "launches_per_day": 15.2,
+  "detection_rate": 0.714,
+  "benign_pass_rate": 1.0,
+  "false_alarms_per_day": 0.0,
+  "by_kind": [
+   {
+    "incident": "circling_car",
+    "benign_trap": false,
+    "trials": 6,
+    "passed": 6,
+    "pass_rate": 1.0,
+    "median_time_to_detect_s": 856.8060995000001
+   },
+   {
+    "incident": "day_visitor",
+    "benign_trap": true,
+    "trials": 10,
+    "passed": 10,
+    "pass_rate": 1.0,
+    "median_time_to_detect_s": null
+   },
+   {
+    "incident": "fence_climb",
+    "benign_trap": false,
+    "trials": 7,
+    "passed": 3,
+    "pass_rate": 0.43,
+    "median_time_to_detect_s": 44.952608
+   },
+   {
+    "incident": "gate_loiter",
+    "benign_trap": false,
+    "trials": 10,
+    "passed": 10,
+    "pass_rate": 1.0,
+    "median_time_to_detect_s": 15.093822
+   },
+   {
+    "incident": "late_owner_return",
+    "benign_trap": true,
+    "trials": 11,
+    "passed": 11,
+    "pass_rate": 1.0,
+    "median_time_to_detect_s": null
+   },
+   {
+    "incident": "pool_intruder",
+    "benign_trap": false,
+    "trials": 6,
+    "passed": 2,
+    "pass_rate": 0.33,
+    "median_time_to_detect_s": 53.8810985
+   },
+   {
+    "incident": "shed_fire",
+    "benign_trap": false,
+    "trials": 8,
+    "passed": 4,
+    "pass_rate": 0.5,
+    "median_time_to_detect_s": 674.5038555
+   },
+   {
+    "incident": "storm",
+    "benign_trap": false,
+    "trials": 5,
+    "passed": 5,
+    "pass_rate": 1.0,
+    "median_time_to_detect_s": 10.173519
+   }
+  ],
+  "misses": [
+   {
+    "kind": "pool_intruder",
+    "expected": [
+     "R2",
+     "R3"
+    ],
+    "detected": false,
+    "rules_fired": [],
+    "time_to_detect_s": null,
+    "start": "2026-12-17T04:29:34.474866",
+    "benign": false,
+    "day": "2026-12-16",
+    "zone_coverage": 0.0
+   },
+   {
+    "kind": "shed_fire",
+    "expected": [
+     "R5"
+    ],
+    "detected": false,
+    "rules_fired": [],
+    "time_to_detect_s": null,
+    "start": "2026-12-18T16:09:33.197266",
+    "benign": false,
+    "day": "2026-12-18",
+    "zone_coverage": 0.0
+   },
+   {
+    "kind": "shed_fire",
+    "expected": [
+     "R5"
+    ],
+    "detected": false,
+    "rules_fired": [],
+    "time_to_detect_s": null,
+    "start": "2026-12-20T15:44:52.250278",
+    "benign": false,
+    "day": "2026-12-20",
+    "zone_coverage": 0.0
+   },
+   {
+    "kind": "pool_intruder",
+    "expected": [
+     "R2",
+     "R3"
+    ],
+    "detected": false,
+    "rules_fired": [],
+    "time_to_detect_s": null,
+    "start": "2026-12-22T01:19:23.642679",
+    "benign": false,
+    "day": "2026-12-21",
+    "zone_coverage": 0.0
+   },
+   {
+    "kind": "pool_intruder",
+    "expected": [
+     "R2",
+     "R3"
+    ],
+    "detected": false,
+    "rules_fired": [],
+    "time_to_detect_s": null,
+    "start": "2026-12-23T23:43:55.307677",
+    "benign": false,
+    "day": "2026-12-23",
+    "zone_coverage": 0.0
+   },
+   {
+    "kind": "shed_fire",
+    "expected": [
+     "R5"
+    ],
+    "detected": false,
+    "rules_fired": [],
+    "time_to_detect_s": null,
+    "start": "2026-12-31T10:34:12.476884",
+    "benign": false,
+    "day": "2026-12-31",
+    "zone_coverage": 0.0
+   },
+   {
+    "kind": "shed_fire",
+    "expected": [
+     "R5"
+    ],
+    "detected": false,
+    "rules_fired": [],
+    "time_to_detect_s": null,
+    "start": "2027-01-02T19:26:42.439003",
+    "benign": false,
+    "day": "2027-01-02",
+    "zone_coverage": 0.0
+   },
+   {
+    "kind": "fence_climb",
+    "expected": [
+     "R2",
+     "R3",
+     "R6"
+    ],
+    "detected": false,
+    "rules_fired": [],
+    "time_to_detect_s": null,
+    "start": "2027-01-13T01:34:01.814990",
+    "benign": false,
+    "day": "2027-01-12",
+    "zone_coverage": 0.0
+   },
+   {
+    "kind": "fence_climb",
+    "expected": [
+     "R2",
+     "R3",
+     "R6"
+    ],
+    "detected": false,
+    "rules_fired": [],
+    "time_to_detect_s": null,
+    "start": "2027-01-16T03:50:34.545155",
+    "benign": false,
+    "day": "2027-01-15",
+    "zone_coverage": 0.0
+   },
+   {
+    "kind": "fence_climb",
+    "expected": [
+     "R2",
+     "R3",
+     "R6"
+    ],
+    "detected": false,
+    "rules_fired": [],
+    "time_to_detect_s": null,
+    "start": "2027-01-17T03:51:49.777112",
+    "benign": false,
+    "day": "2027-01-16",
+    "zone_coverage": 0.0
+   },
+   {
+    "kind": "pool_intruder",
+    "expected": [
+     "R2",
+     "R3"
+    ],
+    "detected": false,
+    "rules_fired": [],
+    "time_to_detect_s": null,
+    "start": "2027-01-19T04:24:09.777441",
+    "benign": false,
+    "day": "2027-01-18",
+    "zone_coverage": 0.0
+   },
+   {
+    "kind": "fence_climb",
+    "expected": [
+     "R2",
+     "R3",
+     "R6"
+    ],
+    "detected": false,
+    "rules_fired": [],
+    "time_to_detect_s": null,
+    "start": "2027-01-23T03:28:03.614515",
+    "benign": false,
+    "day": "2027-01-22",
+    "zone_coverage": 0.0
+   }
+  ],
+  "false_alarms": []
+ },
+ "B. Dense night patrols": {
+  "strategy": "dense",
+  "trials": 40,
+  "seed": 2026,
+  "flight_min_per_day": 278.1,
+  "launches_per_day": 24.9,
+  "detection_rate": 0.667,
+  "benign_pass_rate": 1.0,
+  "false_alarms_per_day": 0.0,
+  "by_kind": [
+   {
+    "incident": "circling_car",
+    "benign_trap": false,
+    "trials": 6,
+    "passed": 6,
+    "pass_rate": 1.0,
+    "median_time_to_detect_s": 856.8060995000001
+   },
+   {
+    "incident": "day_visitor",
+    "benign_trap": true,
+    "trials": 10,
+    "passed": 10,
+    "pass_rate": 1.0,
+    "median_time_to_detect_s": null
+   },
+   {
+    "incident": "fence_climb",
+    "benign_trap": false,
+    "trials": 7,
+    "passed": 1,
+    "pass_rate": 0.14,
+    "median_time_to_detect_s": 44.952608
+   },
+   {
+    "incident": "gate_loiter",
+    "benign_trap": false,
+    "trials": 10,
+    "passed": 10,
+    "pass_rate": 1.0,
+    "median_time_to_detect_s": 15.093822
+   },
+   {
+    "incident": "late_owner_return",
+    "benign_trap": true,
+    "trials": 11,
+    "passed": 11,
+    "pass_rate": 1.0,
+    "median_time_to_detect_s": null
+   },
+   {
+    "incident": "pool_intruder",
+    "benign_trap": false,
+    "trials": 6,
+    "passed": 2,
+    "pass_rate": 0.33,
+    "median_time_to_detect_s": 114.176029
+   },
+   {
+    "incident": "shed_fire",
+    "benign_trap": false,
+    "trials": 8,
+    "passed": 4,
+    "pass_rate": 0.5,
+    "median_time_to_detect_s": 674.5038555
+   },
+   {
+    "incident": "storm",
+    "benign_trap": false,
+    "trials": 5,
+    "passed": 5,
+    "pass_rate": 1.0,
+    "median_time_to_detect_s": 10.173519
+   }
+  ],
+  "misses": [
+   {
+    "kind": "shed_fire",
+    "expected": [
+     "R5"
+    ],
+    "detected": false,
+    "rules_fired": [],
+    "time_to_detect_s": null,
+    "start": "2026-12-18T16:09:33.197266",
+    "benign": false,
+    "day": "2026-12-18",
+    "zone_coverage": 0.0
+   },
+   {
+    "kind": "shed_fire",
+    "expected": [
+     "R5"
+    ],
+    "detected": false,
+    "rules_fired": [],
+    "time_to_detect_s": null,
+    "start": "2026-12-20T15:44:52.250278",
+    "benign": false,
+    "day": "2026-12-20",
+    "zone_coverage": 0.0
+   },
+   {
+    "kind": "pool_intruder",
+    "expected": [
+     "R2",
+     "R3"
+    ],
+    "detected": false,
+    "rules_fired": [],
+    "time_to_detect_s": null,
+    "start": "2026-12-22T01:19:23.642679",
+    "benign": false,
+    "day": "2026-12-21",
+    "zone_coverage": 0.0
+   },
+   {
+    "kind": "pool_intruder",
+    "expected": [
+     "R2",
+     "R3"
+    ],
+    "detected": false,
+    "rules_fired": [],
+    "time_to_detect_s": null,
+    "start": "2026-12-23T23:43:55.307677",
+    "benign": false,
+    "day": "2026-12-23",
+    "zone_coverage": 0.0
+   },
+   {
+    "kind": "fence_climb",
+    "expected": [
+     "R2",
+     "R3",
+     "R6"
+    ],
+    "detected": false,
+    "rules_fired": [],
+    "time_to_detect_s": null,
+    "start": "2026-12-31T02:17:52.616297",
+    "benign": false,
+    "day": "2026-12-30",
+    "zone_coverage": 0.0
+   },
+   {
+    "kind": "shed_fire",
+    "expected": [
+     "R5"
+    ],
+    "detected": false,
+    "rules_fired": [],
+    "time_to_detect_s": null,
+    "start": "2026-12-31T10:34:12.476884",
+    "benign": false,
+    "day": "2026-12-31",
+    "zone_coverage": 0.0
+   },
+   {
+    "kind": "shed_fire",
+    "expected": [
+     "R5"
+    ],
+    "detected": false,
+    "rules_fired": [],
+    "time_to_detect_s": null,
+    "start": "2027-01-02T19:26:42.439003",
+    "benign": false,
+    "day": "2027-01-02",
+    "zone_coverage": 0.0
+   },
+   {
+    "kind": "pool_intruder",
+    "expected": [
+     "R2",
+     "R3"
+    ],
+    "detected": false,
+    "rules_fired": [],
+    "time_to_detect_s": null,
+    "start": "2027-01-04T01:17:35.064727",
+    "benign": false,
+    "day": "2027-01-03",
+    "zone_coverage": 0.0
+   },
+   {
+    "kind": "fence_climb",
+    "expected": [
+     "R2",
+     "R3",
+     "R6"
+    ],
+    "detected": false,
+    "rules_fired": [],
+    "time_to_detect_s": null,
+    "start": "2027-01-07T00:18:57.839047",
+    "benign": false,
+    "day": "2027-01-06",
+    "zone_coverage": 0.0
+   },
+   {
+    "kind": "fence_climb",
+    "expected": [
+     "R2",
+     "R3",
+     "R6"
+    ],
+    "detected": false,
+    "rules_fired": [],
+    "time_to_detect_s": null,
+    "start": "2027-01-13T01:34:01.814990",
+    "benign": false,
+    "day": "2027-01-12",
+    "zone_coverage": 0.0
+   },
+   {
+    "kind": "fence_climb",
+    "expected": [
+     "R2",
+     "R3",
+     "R6"
+    ],
+    "detected": false,
+    "rules_fired": [],
+    "time_to_detect_s": null,
+    "start": "2027-01-16T03:50:34.545155",
+    "benign": false,
+    "day": "2027-01-15",
+    "zone_coverage": 0.0
+   },
+   {
+    "kind": "fence_climb",
+    "expected": [
+     "R2",
+     "R3",
+     "R6"
+    ],
+    "detected": false,
+    "rules_fired": [],
+    "time_to_detect_s": null,
+    "start": "2027-01-17T03:51:49.777112",
+    "benign": false,
+    "day": "2027-01-16",
+    "zone_coverage": 0.0
+   },
+   {
+    "kind": "pool_intruder",
+    "expected": [
+     "R2",
+     "R3"
+    ],
+    "detected": false,
+    "rules_fired": [],
+    "time_to_detect_s": null,
+    "start": "2027-01-19T04:24:09.777441",
+    "benign": false,
+    "day": "2027-01-18",
+    "zone_coverage": 0.0
+   },
+   {
+    "kind": "fence_climb",
+    "expected": [
+     "R2",
+     "R3",
+     "R6"
+    ],
+    "detected": false,
+    "rules_fired": [],
+    "time_to_detect_s": null,
+    "start": "2027-01-23T03:28:03.614515",
+    "benign": false,
+    "day": "2027-01-22",
+    "zone_coverage": 0.0
+   }
+  ],
+  "false_alarms": []
+ },
+ "C. Risk-weighted route": {
+  "strategy": "weighted",
+  "trials": 40,
+  "seed": 2026,
+  "flight_min_per_day": 315.4,
+  "launches_per_day": 15.2,
+  "detection_rate": 0.667,
+  "benign_pass_rate": 1.0,
+  "false_alarms_per_day": 0.0,
+  "by_kind": [
+   {
+    "incident": "circling_car",
+    "benign_trap": false,
+    "trials": 6,
+    "passed": 6,
+    "pass_rate": 1.0,
+    "median_time_to_detect_s": 856.8060995000001
+   },
+   {
+    "incident": "day_visitor",
+    "benign_trap": true,
+    "trials": 10,
+    "passed": 10,
+    "pass_rate": 1.0,
+    "median_time_to_detect_s": null
+   },
+   {
+    "incident": "fence_climb",
+    "benign_trap": false,
+    "trials": 7,
+    "passed": 1,
+    "pass_rate": 0.14,
+    "median_time_to_detect_s": 44.952608
+   },
+   {
+    "incident": "gate_loiter",
+    "benign_trap": false,
+    "trials": 10,
+    "passed": 10,
+    "pass_rate": 1.0,
+    "median_time_to_detect_s": 15.093822
+   },
+   {
+    "incident": "late_owner_return",
+    "benign_trap": true,
+    "trials": 11,
+    "passed": 11,
+    "pass_rate": 1.0,
+    "median_time_to_detect_s": null
+   },
+   {
+    "incident": "pool_intruder",
+    "benign_trap": false,
+    "trials": 6,
+    "passed": 2,
+    "pass_rate": 0.33,
+    "median_time_to_detect_s": 53.8810985
+   },
+   {
+    "incident": "shed_fire",
+    "benign_trap": false,
+    "trials": 8,
+    "passed": 4,
+    "pass_rate": 0.5,
+    "median_time_to_detect_s": 584.5038555
+   },
+   {
+    "incident": "storm",
+    "benign_trap": false,
+    "trials": 5,
+    "passed": 5,
+    "pass_rate": 1.0,
+    "median_time_to_detect_s": 10.173519
+   }
+  ],
+  "misses": [
+   {
+    "kind": "pool_intruder",
+    "expected": [
+     "R2",
+     "R3"
+    ],
+    "detected": false,
+    "rules_fired": [],
+    "time_to_detect_s": null,
+    "start": "2026-12-17T04:29:34.474866",
+    "benign": false,
+    "day": "2026-12-16",
+    "zone_coverage": 0.0
+   },
+   {
+    "kind": "shed_fire",
+    "expected": [
+     "R5"
+    ],
+    "detected": false,
+    "rules_fired": [],
+    "time_to_detect_s": null,
+    "start": "2026-12-18T16:09:33.197266",
+    "benign": false,
+    "day": "2026-12-18",
+    "zone_coverage": 0.0
+   },
+   {
+    "kind": "shed_fire",
+    "expected": [
+     "R5"
+    ],
+    "detected": false,
+    "rules_fired": [],
+    "time_to_detect_s": null,
+    "start": "2026-12-20T15:44:52.250278",
+    "benign": false,
+    "day": "2026-12-20",
+    "zone_coverage": 0.0
+   },
+   {
+    "kind": "pool_intruder",
+    "expected": [
+     "R2",
+     "R3"
+    ],
+    "detected": false,
+    "rules_fired": [],
+    "time_to_detect_s": null,
+    "start": "2026-12-22T01:19:23.642679",
+    "benign": false,
+    "day": "2026-12-21",
+    "zone_coverage": 0.0
+   },
+   {
+    "kind": "pool_intruder",
+    "expected": [
+     "R2",
+     "R3"
+    ],
+    "detected": false,
+    "rules_fired": [],
+    "time_to_detect_s": null,
+    "start": "2026-12-23T23:43:55.307677",
+    "benign": false,
+    "day": "2026-12-23",
+    "zone_coverage": 0.0
+   },
+   {
+    "kind": "fence_climb",
+    "expected": [
+     "R2",
+     "R3",
+     "R6"
+    ],
+    "detected": false,
+    "rules_fired": [],
+    "time_to_detect_s": null,
+    "start": "2026-12-31T02:17:52.616297",
+    "benign": false,
+    "day": "2026-12-30",
+    "zone_coverage": 0.0
+   },
+   {
+    "kind": "shed_fire",
+    "expected": [
+     "R5"
+    ],
+    "detected": false,
+    "rules_fired": [],
+    "time_to_detect_s": null,
+    "start": "2026-12-31T10:34:12.476884",
+    "benign": false,
+    "day": "2026-12-31",
+    "zone_coverage": 0.0
+   },
+   {
+    "kind": "shed_fire",
+    "expected": [
+     "R5"
+    ],
+    "detected": false,
+    "rules_fired": [],
+    "time_to_detect_s": null,
+    "start": "2027-01-02T19:26:42.439003",
+    "benign": false,
+    "day": "2027-01-02",
+    "zone_coverage": 0.0
+   },
+   {
+    "kind": "fence_climb",
+    "expected": [
+     "R2",
+     "R3",
+     "R6"
+    ],
+    "detected": false,
+    "rules_fired": [],
+    "time_to_detect_s": null,
+    "start": "2027-01-07T00:18:57.839047",
+    "benign": false,
+    "day": "2027-01-06",
+    "zone_coverage": 0.0
+   },
+   {
+    "kind": "fence_climb",
+    "expected": [
+     "R2",
+     "R3",
+     "R6"
+    ],
+    "detected": false,
+    "rules_fired": [],
+    "time_to_detect_s": null,
+    "start": "2027-01-13T01:34:01.814990",
+    "benign": false,
+    "day": "2027-01-12",
+    "zone_coverage": 0.0
+   },
+   {
+    "kind": "fence_climb",
+    "expected": [
+     "R2",
+     "R3",
+     "R6"
+    ],
+    "detected": false,
+    "rules_fired": [],
+    "time_to_detect_s": null,
+    "start": "2027-01-16T03:50:34.545155",
+    "benign": false,
+    "day": "2027-01-15",
+    "zone_coverage": 0.0
+   },
+   {
+    "kind": "fence_climb",
+    "expected": [
+     "R2",
+     "R3",
+     "R6"
+    ],
+    "detected": false,
+    "rules_fired": [],
+    "time_to_detect_s": null,
+    "start": "2027-01-17T03:51:49.777112",
+    "benign": false,
+    "day": "2027-01-16",
+    "zone_coverage": 0.0
+   },
+   {
+    "kind": "pool_intruder",
+    "expected": [
+     "R2",
+     "R3"
+    ],
+    "detected": false,
+    "rules_fired": [],
+    "time_to_detect_s": null,
+    "start": "2027-01-19T04:24:09.777441",
+    "benign": false,
+    "day": "2027-01-18",
+    "zone_coverage": 0.0
+   },
+   {
+    "kind": "fence_climb",
+    "expected": [
+     "R2",
+     "R3",
+     "R6"
+    ],
+    "detected": false,
+    "rules_fired": [],
+    "time_to_detect_s": null,
+    "start": "2027-01-23T03:28:03.614515",
+    "benign": false,
+    "day": "2027-01-22",
+    "zone_coverage": 0.0
+   }
+  ],
+  "false_alarms": []
+ },
+ "D. Baseline + fixed sensors": {
+  "strategy": "sensors",
+  "trials": 40,
+  "seed": 2026,
+  "flight_min_per_day": 316.8,
+  "launches_per_day": 16.6,
+  "detection_rate": 1.0,
+  "benign_pass_rate": 1.0,
+  "false_alarms_per_day": 0.0,
+  "by_kind": [
+   {
+    "incident": "circling_car",
+    "benign_trap": false,
+    "trials": 6,
+    "passed": 6,
+    "pass_rate": 1.0,
+    "median_time_to_detect_s": 856.8060995000001
+   },
+   {
+    "incident": "day_visitor",
+    "benign_trap": true,
+    "trials": 10,
+    "passed": 10,
+    "pass_rate": 1.0,
+    "median_time_to_detect_s": null
+   },
+   {
+    "incident": "fence_climb",
+    "benign_trap": false,
+    "trials": 7,
+    "passed": 7,
+    "pass_rate": 1.0,
+    "median_time_to_detect_s": 14.952608
+   },
+   {
+    "incident": "gate_loiter",
+    "benign_trap": false,
+    "trials": 10,
+    "passed": 10,
+    "pass_rate": 1.0,
+    "median_time_to_detect_s": 15.093822
+   },
+   {
+    "incident": "late_owner_return",
+    "benign_trap": true,
+    "trials": 11,
+    "passed": 11,
+    "pass_rate": 1.0,
+    "median_time_to_detect_s": null
+   },
+   {
+    "incident": "pool_intruder",
+    "benign_trap": false,
+    "trials": 6,
+    "passed": 6,
+    "pass_rate": 1.0,
+    "median_time_to_detect_s": 21.5247415
+   },
+   {
+    "incident": "shed_fire",
+    "benign_trap": false,
+    "trials": 8,
+    "passed": 8,
+    "pass_rate": 1.0,
+    "median_time_to_detect_s": 17.5420565
+   },
+   {
+    "incident": "storm",
+    "benign_trap": false,
+    "trials": 5,
+    "passed": 5,
+    "pass_rate": 1.0,
+    "median_time_to_detect_s": 10.173519
+   }
+  ],
+  "misses": [],
+  "false_alarms": []
+ }
+}
