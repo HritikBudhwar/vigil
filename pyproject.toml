@@ -1,0 +1,24 @@
+[project]
+name = "vigil"
+version = "0.1.0"
+description = "Vigil - drone security analyst agent prototype"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=2.20.0",
+    "pandas>=3.1.2",
+    "plotly>=7.2.0",
+    "pydantic>=2.14.4",
+    "pyyaml>=6.0.4",
+    "streamlit>=1.68.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,19 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Secrets and local scratch
+.streamlit/secrets.toml
+.env
+data/video_frames/
+data/video.db
+# data/vigil.db, data/eval_results.json and data/llm_cache.json are committed on purpose:
+# the deployed app reads them instead of re-simulating and re-calling the API.
+.pytest_cache/
