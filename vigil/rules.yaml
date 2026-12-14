@@ -1,0 +1,127 @@
+# Vigil alert rules.
+#
+# Fast path: these run on every frame in a few microseconds. They decide *whether* to
+# alert; the LLM reasoner later explains and correlates. Placeholders available in
+# `message`: {label} {zone} {time} {dwell} {count} {value}
+#
+# `unless` suppresses a rule using the learned pattern of life:
+#   familiar -> entity seen on >= 2 previous days
+#   routine  -> entity seen in this zone at about this time on >= 2 previous days
+# Suppressed hits are recorded and shown in the dashboard; nothing is silently dropped.
+
+rules:
+  - id: R1
+    name: Loitering at an entry point at night
+    type: dwell
+    category: security
+    severity: high
+    cls: person
+    zones: [main_gate, porch, east_fence]
+    when: night
+    min_dwell_s: 120
+    unless: routine
+    message: "{label} loitering at {zone}, {time}."
+
+  - id: R2
+    name: Unrecognised person on the property at night
+    type: presence
+    category: security
+    severity: medium
+    cls: person
+    zones: any
+    when: night
+    unless: routine
+    cooldown_s: 3600
+    message: "Unrecognised person at {zone}, {time}."
+
+  - id: R3
+    name: Person in a restricted area at night
+    type: presence
+    category: security
+    severity: high
+    cls: person
+    zones: [pool, shed, garden, east_fence]
+    when: night
+    unless: routine
+    cooldown_s: 1800
+    message: "{label} in restricted area ({zone}), {time}."
+
+  - id: R4
+    name: Vehicle circling / repeated pass at the gate
+    type: repeat_visit
+    category: security
+    severity: medium
+    cls: vehicle
+    zones: [main_gate]
+    when: any
+    min_count: 2
+    window_s: 1800
+    unless: familiar
+    message: "{label} passed the main gate {count} times in 30 min, {time}."
+
+  - id: R5
+    name: Fire or smoke detected
+    type: presence
+    category: safety
+    severity: critical
+    cls: hazard
+    zones: any
+    when: any
+    cooldown_s: 3600
+    message: "{label} detected at {zone}, {time}."
+
+  - id: R6
+    name: Attempted entry (tampering or climbing)
+    type: activity
+    category: security
+    severity: high
+    cls: person
+    zones: any
+    when: any
+    activities: [trying the latch, forcing entry, climbing]
+    unless: familiar
+    cooldown_s: 1800
+    message: "{label} attempting entry at {zone} ({activity}), {time}."
+
+  - id: S1
+    name: Low battery during a mission
+    type: telemetry
+    category: safety
+    severity: medium
+    field: battery_pct
+    op: "<"
+    value: 30
+    require_airborne: true
+    message: "Drone battery at {value}% while airborne, {time}."
+
+  - id: S2
+    name: Critical battery
+    type: telemetry
+    category: safety
+    severity: high
+    field: battery_pct
+    op: "<"
+    value: 20
+    require_airborne: true
+    message: "Drone battery critical ({value}%), {time}."
+
+  - id: S3
+    name: Wind above safe flight limit
+    type: telemetry
+    category: safety
+    severity: medium
+    field: wind_mps
+    op: ">"
+    value: 12
+    message: "Wind {value} m/s exceeds the 12 m/s flight limit, {time}."
+
+  - id: A1
+    name: Familiar vehicle at an unusual time
+    type: unusual_time
+    category: security
+    severity: info
+    cls: vehicle
+    zones: [main_gate]
+    when: night
+    cooldown_s: 10800
+    message: "{label} at {zone} at an unusual time, {time}."
